@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dcefc4">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Sprout Pal">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="description" content="Sprout Pal starter setup app for choosing a pet companion and farm background.">
+  <title>Sprout Pal Setup</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="device-stage">
+    <section class="iphone-app" aria-label="Sprout Pal initialization flow">
+      <div class="status-bar">
+        <span>9:41</span>
+        <span class="status-icons" aria-hidden="true"><i></i><i></i><i></i><b></b></span>
+      </div>
+
+      <div class="pages">
+        <article class="page active" data-page="0">
+          <header class="page-header">
+            <p>Step 1 / 3</p>
+            <h1>Choose your pet</h1>
+            <span>Pick a companion to grow with you.</span>
+          </header>
+
+          <div class="pet-grid" id="petGrid">
+            <button class="choice-card pet-card selected" type="button" data-kind="pet" data-name="Axolotl" data-src="assets/generated-selection/pet-axolotl.png">
+              <img src="assets/generated-selection/pet-axolotl.png" alt="Axolotl">
+            </button>
+            <button class="choice-card pet-card" type="button" data-kind="pet" data-name="Frog" data-src="assets/generated-selection/pet-frog.png">
+              <img src="assets/generated-selection/pet-frog.png" alt="Frog">
+            </button>
+            <button class="choice-card pet-card" type="button" data-kind="pet" data-name="Cow" data-src="assets/generated-selection/pet-cow.png">
+              <img src="assets/generated-selection/pet-cow.png" alt="Cow">
+            </button>
+            <button class="choice-card pet-card" type="button" data-kind="pet" data-name="Raccoon" data-src="assets/generated-selection/pet-raccoon.png">
+              <img src="assets/generated-selection/pet-raccoon.png" alt="Raccoon">
+            </button>
+            <button class="choice-card pet-card" type="button" data-kind="pet" data-name="Bunny" data-src="assets/generated-selection/pet-bunny.png">
+              <img src="assets/generated-selection/pet-bunny.png" alt="Bunny">
+            </button>
+            <button class="choice-card pet-card" type="button" data-kind="pet" data-name="Kitten" data-src="assets/generated-selection/pet-kitten.png">
+              <img src="assets/generated-selection/pet-kitten.png" alt="Kitten">
+            </button>
+            <button class="choice-card pet-card" type="button" data-kind="pet" data-name="Puppy" data-src="assets/generated-selection/pet-puppy.png">
+              <img src="assets/generated-selection/pet-puppy.png" alt="Puppy">
+            </button>
+            <button class="choice-card pet-card" type="button" data-kind="pet" data-name="Duckling" data-src="assets/generated-selection/pet-duckling.png">
+              <img src="assets/generated-selection/pet-duckling.png" alt="Duckling">
+            </button>
+            <button class="choice-card pet-card" type="button" data-kind="pet" data-name="Fox" data-src="assets/generated-selection/pet-fox.png">
+              <img src="assets/generated-selection/pet-fox.png" alt="Fox">
+            </button>
+            <button class="choice-card pet-card" type="button" data-kind="pet" data-name="Panda" data-src="assets/generated-selection/pet-panda.png">
+              <img src="assets/generated-selection/pet-panda.png" alt="Panda">
+            </button>
+          </div>
+        </article>
+
+        <article class="page" data-page="1">
+          <header class="page-header">
+            <p>Step 2 / 3</p>
+            <h1>Choose a world</h1>
+            <span>Select the background for your starter farm.</span>
+          </header>
+
+          <div class="background-list" id="backgroundGrid">
+            <button class="choice-card bg-card selected" type="button" data-kind="background" data-name="Blue Meadow" data-src="assets/generated-selection/bg-blue-meadow.png">
+              <img src="assets/generated-selection/bg-blue-meadow.png" alt="Blue Meadow">
+            </button>
+            <button class="choice-card bg-card" type="button" data-kind="background" data-name="Soft Garden" data-src="assets/generated-selection/bg-soft-garden.png">
+              <img src="assets/generated-selection/bg-soft-garden.png" alt="Soft Garden">
+            </button>
+            <button class="choice-card bg-card" type="button" data-kind="background" data-name="Greenhouse" data-src="assets/generated-selection/bg-greenhouse.png">
+              <img src="assets/generated-selection/bg-greenhouse.png" alt="Greenhouse">
+            </button>
+            <button class="choice-card bg-card" type="button" data-kind="background" data-name="Sunset Farm" data-src="assets/generated-selection/bg-sunset-farm.png">
+              <img src="assets/generated-selection/bg-sunset-farm.png" alt="Sunset Farm">
+            </button>
+            <button class="choice-card bg-card" type="button" data-kind="background" data-name="Star Cottage" data-src="assets/generated-selection/bg-star-cottage.png">
+              <img src="assets/generated-selection/bg-star-cottage.png" alt="Star Cottage">
+            </button>
+          </div>
+        </article>
+
+        <article class="page" data-page="2">
+          <header class="page-header">
+            <p>Step 3 / 3</p>
+            <h1>Ready to start</h1>
+            <span>Your starter set is ready.</span>
+          </header>
+
+          <section class="confirm-card">
+            <div class="selected-world">
+              <span>Background</span>
+              <img id="selectedBackgroundImage" src="assets/generated-selection/bg-blue-meadow.png" alt="Selected background: Blue Meadow">
+            </div>
+            <div class="selected-pet">
+              <span>Companion</span>
+              <img id="selectedPetImage" src="assets/generated-selection/cutout-pet-axolotl.png" alt="Selected pet: Axolotl">
+            </div>
+          </section>
+
+          <p class="result-name" id="selectionText">Axolotl + Blue Meadow</p>
+        </article>
+
+        <article class="page" data-page="3">
+          <header class="page-header">
+            <p>Growth System</p>
+            <h1>Here's how it works</h1>
+            <span>Care tasks help your companion and farm grow.</span>
+          </header>
+
+          <section class="feature-list">
+            <article class="feature-card">
+              <span class="feature-icon heart">♥</span>
+              <div>
+                <h2>Resist cravings</h2>
+                <p>Use quick tools and activities when an urge appears.</p>
+              </div>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon star">★</span>
+              <div>
+                <h2>Earn rewards</h2>
+                <p>Gain seeds, coins and badges for every small win.</p>
+              </div>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon sprout">♣</span>
+              <div>
+                <h2>Help them grow</h2>
+                <p>Your companion grows when you complete care tasks.</p>
+              </div>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon home">⌂</span>
+              <div>
+                <h2>Build your farm</h2>
+                <p>Unlock crops, decor and new areas over time.</p>
+              </div>
+            </article>
+          </section>
+
+          <section class="farm-preview">
+            <img id="featureBackgroundImage" src="assets/generated-selection/bg-blue-meadow.png" alt="Selected farm world">
+            <img id="featurePetImage" src="assets/generated-selection/cutout-pet-axolotl.png" alt="Selected companion">
+          </section>
+        </article>
+
+        <article class="page register-page" data-page="4">
+          <header class="page-header night-header">
+            <p>Start</p>
+            <h1>Your journey starts now</h1>
+            <span>Daily check-in begins today.</span>
+          </header>
+
+          <section class="journey-card">
+            <div class="journey-scene">
+              <img id="journeyBackgroundImage" src="assets/generated-selection/bg-blue-meadow.png" alt="Selected farm world">
+              <img id="journeyPetImage" src="assets/generated-selection/cutout-pet-axolotl.png" alt="Selected companion">
+            </div>
+            <div class="checkin-card">
+              <span class="calendar-card">1</span>
+              <div>
+                <h2>Daily Check-in</h2>
+                <p>Check in each day to earn rewards and help your companion.</p>
+              </div>
+            </div>
+          </section>
+
+          <form class="register-form">
+            <label>
+              <span>Nickname</span>
+              <input id="nicknameInput" type="text" value="Sprout Friend" autocomplete="nickname">
+            </label>
+            <label>
+              <span>Reminder time</span>
+              <select id="reminderInput">
+                <option>After school</option>
+                <option>Evening</option>
+                <option>Before bed</option>
+                <option>Weekend mornings</option>
+              </select>
+            </label>
+          </form>
+        </article>
+
+        <article class="page" data-page="5">
+          <header class="page-header">
+            <p>Questionnaire</p>
+            <h1>Small check-in</h1>
+            <span>A few answers help shape your pet care plan.</span>
+          </header>
+
+          <form class="questionnaire" id="questionnaireForm">
+            <fieldset>
+              <legend>How often do you vape?</legend>
+              <label class="option-card selected">
+                <input type="radio" name="frequency" value="a few times a week" checked>
+                <span>A few times a week</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="frequency" value="once a day">
+                <span>Once a day</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="frequency" value="several times a day">
+                <span>Several times a day</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="frequency" value="not sure yet">
+                <span>Not sure yet</span>
+              </label>
+            </fieldset>
+
+            <fieldset>
+              <legend>When do you usually vape?</legend>
+              <label class="option-card selected">
+                <input type="radio" name="timing" value="after school" checked>
+                <span>After school</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="timing" value="after waking up">
+                <span>After waking up</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="timing" value="evening">
+                <span>Evening</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="timing" value="with friends">
+                <span>With friends</span>
+              </label>
+              <label class="option-card">
+                <input type="radio" name="timing" value="when stressed">
+                <span>When stressed</span>
+              </label>
+            </fieldset>
+          </form>
+        </article>
+
+        <article class="page" data-page="6">
+          <header class="page-header">
+            <p>Personalised</p>
+            <h1>Pet care plan</h1>
+            <span id="planSubtitle">A starter routine made for your companion.</span>
+          </header>
+
+          <section class="plan-hero">
+            <img id="planPetImage" src="assets/generated-selection/cutout-pet-axolotl.png" alt="Selected companion">
+            <div>
+              <span>Day 1 / 7</span>
+              <h2 id="planTitle">Axolotl's first care plan</h2>
+              <p id="planIntro">Small care tasks unlock seeds, food and growth points.</p>
+            </div>
+          </section>
+
+          <section class="care-plan-list">
+            <article>
+              <span class="care-icon">♥</span>
+              <div>
+                <h2 id="planTaskOne">After school comfort quest</h2>
+                <p>Water break, 5-minute walk, then feed your companion one seed.</p>
+              </div>
+              <b>+10 XP</b>
+            </article>
+            <article>
+              <span class="care-icon">★</span>
+              <div>
+                <h2>Reward swap</h2>
+                <p>Turn one avoided purchase into food, decor or farm coins.</p>
+              </div>
+              <b>2 seeds</b>
+            </article>
+            <article>
+              <span class="care-icon">♣</span>
+              <div>
+                <h2>Growth check</h2>
+                <p>Log your care moment and watch your companion grow.</p>
+              </div>
+              <b>+1 leaf</b>
+            </article>
+          </section>
+        </article>
+      </div>
+
+      <footer class="app-footer">
+        <button class="ghost-button" id="backButton" type="button">Back</button>
+        <div class="dots" aria-label="Step progress">
+          <span class="active"></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <button class="primary-button" id="nextButton" type="button">Next</button>
+      </footer>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
